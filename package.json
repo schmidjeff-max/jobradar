@@ -1,0 +1,12 @@
+{
+  "name": "jobradar",
+  "version": "1.0.0",
+  "description": "Daily remote sales job emailer",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.0"
+  }
+}
